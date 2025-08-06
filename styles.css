@@ -1,0 +1,206 @@
+/* Base Styles */
+:root {
+    --primary-color: #e11d48;
+    --primary-light: #fef2f2;
+    --primary-dark: #9f1239;
+    --gray-dark: #111827;
+    --gray-medium: #4b5563;
+    --gray-light: #f3f4f6;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    color: var(--gray-dark);
+}
+
+.font-geist-mono {
+    font-family: 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* Button Styles */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: white;
+    color: var(--gray-dark);
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    border: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.btn-secondary:hover {
+    background-color: var(--gray-light);
+}
+
+/* Consumer Group Cards */
+.consumer-group-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.consumer-group-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.consumer-group-icon {
+    width: 48px;
+    height: 48px;
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Market Trends */
+.trend-card {
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.trend-card:hover {
+    transform: translateY(-4px);
+}
+
+.trend-card .progress-bar {
+    height: 0.5rem;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+/* Interactive Map */
+#sg-map {
+    position: relative;
+}
+
+.map-area {
+    cursor: pointer;
+    transition: fill 0.3s ease;
+}
+
+.map-area:hover {
+    fill: #fee2e2;
+}
+
+.map-area.active {
+    fill: #fecaca;
+    stroke: #ef4444;
+    stroke-width: 2;
+}
+
+.filter-btn {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    color: var(--gray-medium);
+    font-size: 0.875rem;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    background-color: var(--gray-light);
+}
+
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Lifestyle Quiz */
+.quiz-option {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.quiz-option:hover {
+    background-color: var(--gray-light);
+}
+
+.quiz-option.selected {
+    border-color: var(--primary-color);
+    background-color: var(--primary-light);
+}
+
+.quiz-option .radio {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid #d1d5db;
+    border-radius: 50%;
+    position: relative;
+}
+
+.quiz-option.selected .radio {
+    border-color: var(--primary-color);
+}
+
+.quiz-option.selected .radio::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0.625rem;
+    height: 0.625rem;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+}
+
+/* Progress Indicator */
+.progress-indicator {
+    height: 0.25rem;
+    background-color: #e5e7eb;
+    border-radius: 1rem;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.progress-indicator .bar {
+    height: 100%;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+/* Mobile Menu */
+@media (max-width: 768px) {
+    #mobile-menu {
+        display: none;
+    }
+    
+    #mobile-menu.active {
+        display: block;
+    }
+}

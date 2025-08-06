@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Singapore Retail Market Insights</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 border-b border-gray-200">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-red-600">
+                    <path d="M16 2C8.268 2 2 8.268 2 16C2 23.732 8.268 30 16 30C23.732 30 30 23.732 30 16C30 8.268 23.732 2 16 2Z" stroke="currentColor" stroke-width="2" fill="white" />
+                    <path d="M10 16L14 20L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="text-lg font-semibold">Singapore Retail Insights</span>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#consumer-groups" class="text-sm font-medium hover:text-gray-600">Consumer Groups</a>
+                <a href="#market-trends" class="text-sm font-medium hover:text-gray-600">Market Trends</a>
+                <a href="#interactive-map" class="text-sm font-medium hover:text-gray-600">Explore SG</a>
+                <a href="#lifestyle-quiz" class="text-sm font-medium hover:text-gray-600">Lifestyle Quiz</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200">
+            <div class="container mx-auto px-4 py-2 space-y-2">
+                <a href="#consumer-groups" class="block text-sm font-medium hover:text-gray-600 py-2">Consumer Groups</a>
+                <a href="#market-trends" class="block text-sm font-medium hover:text-gray-600 py-2">Market Trends</a>
+                <a href="#interactive-map" class="block text-sm font-medium hover:text-gray-600 py-2">Explore SG</a>
+                <a href="#lifestyle-quiz" class="block text-sm font-medium hover:text-gray-600 py-2">Lifestyle Quiz</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-br from-red-50 to-white py-16 md:py-20">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h1 class="text-3xl md:text-4xl font-bold mb-4">Understanding Singapore's Retail Market</h1>
+                    <p class="text-lg md:text-xl text-gray-700 mb-8">Explore consumer behavior, market trends, and retail insights in Singapore's diverse and dynamic marketplace.</p>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <a href="#consumer-groups" class="btn-primary">Explore Consumer Groups</a>
+                        <a href="#lifestyle-quiz" class="btn-secondary">Take Lifestyle Quiz</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consumer Groups Section -->
+        <section id="consumer-groups" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="mb-12 text-center">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-3">Key Consumer Groups in Singapore</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Understanding the distinctive characteristics and preferences of Singapore's diverse consumer segments.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Consumer Group Cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Trends Section -->
+        <section id="market-trends" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="mb-12 text-center">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-3">Key Market Trends</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Discover the evolving trends shaping Singapore's retail landscape and consumer behavior.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Market Trend Cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Methods Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="mb-12 text-center">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-3">Popular Payment Methods</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Singapore's diverse payment ecosystem reflects its tech-savvy and multicultural society.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4 max-w-4xl mx-auto">
+                    <div class="bg-white p-4 rounded-lg border border-gray-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition-shadow">
+                        <i data-lucide="smartphone" class="w-12 h-12 text-blue-500 mb-2"></i>
+                        <h3 class="text-sm font-semibold">PayLah!</h3>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-gray-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition-shadow">
+                        <i data-lucide="grab" class="w-12 h-12 text-green-500 mb-2"></i>
+                        <h3 class="text-sm font-semibold">GrabPay</h3>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-gray-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition-shadow">
+                        <i data-lucide="credit-card" class="w-12 h-12 text-purple-500 mb-2"></i>
+                        <h3 class="text-sm font-semibold">Credit Cards</h3>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-gray-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition-shadow">
+                        <i data-lucide="banknote" class="w-12 h-12 text-yellow-500 mb-2"></i>
+                        <h3 class="text-sm font-semibold">Cash</h3>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-gray-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition-shadow">
+                        <i data-lucide="smartphone-nfc" class="w-12 h-12 text-red-500 mb-2"></i>
+                        <h3 class="text-sm font-semibold">Apple Pay</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Map Section -->
+        <section id="interactive-map" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="mb-12 text-center">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-3">Explore Singapore Shopping Districts</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Discover the unique retail characteristics of Singapore's diverse shopping districts.</p>
+                </div>
+                
+                <div class="flex flex-col lg:flex-row gap-6">
+                    <div class="w-full lg:w-3/5 bg-white rounded-xl shadow-sm p-4 h-[500px] relative">
+                        <div id="sg-map" class="h-full w-full"></div>
+                    </div>
+                    <div class="w-full lg:w-2/5">
+                        <div class="bg-white rounded-xl shadow-sm p-6 mb-4">
+                            <div id="district-info" class="mb-4">
+                                <h3 class="text-lg font-semibold mb-2">Select a district</h3>
+                                <p class="text-gray-600">Click on a district on the map to learn more about its shopping characteristics and popular retail destinations.</p>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <h4 class="text-sm font-medium text-gray-500 mb-2">Filter by interest:</h4>
+                                <div class="flex flex-wrap gap-2" id="map-filters">
+                                    <button class="filter-btn" data-filter="luxury">Luxury Shopping</button>
+                                    <button class="filter-btn" data-filter="local">Local Treasures</button>
+                                    <button class="filter-btn" data-filter="family">Family-Friendly</button>
+                                    <button class="filter-btn" data-filter="tech">Tech & Gadgets</button>
+                                    <button class="filter-btn" data-filter="health">Health & Wellness</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lifestyle Quiz Section -->
+        <section id="lifestyle-quiz" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="mb-12 text-center">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-3">Discover Your Singapore Lifestyle Profile</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Take our interactive quiz to discover your consumer profile and get personalized recommendations.</p>
+                </div>
+                
+                <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-sm p-6">
+                    <div id="quiz-container">
+                        <div id="quiz-start" class="text-center">
+                            <p class="mb-4 text-gray-600">Answer a few questions about your preferences to discover your Singapore lifestyle profile.</p>
+                            <button id="start-quiz" class="btn-primary">Start Quiz</button>
+                        </div>
+                        
+                        <div id="quiz-questions" class="hidden">
+                            <!-- Quiz questions will be dynamically inserted here -->
+                        </div>
+                        
+                        <div id="quiz-result" class="hidden text-center">
+                            <div class="mb-4">
+                                <div class="w-24 h-24 rounded-full bg-gradient-to-br from-red-400 to-red-600 mx-auto flex items-center justify-center text-white text-3xl mb-4">
+                                    <i data-lucide="user" class="w-12 h-12"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2" id="profile-title">Your Profile</h3>
+                                <p class="text-gray-600" id="profile-description">Profile description will appear here.</p>
+                            </div>
+                            
+                            <div class="mt-6 p-4 bg-gray-50 rounded-lg">
+                                <h4 class="font-semibold mb-2">Personalized Recommendations</h4>
+                                <ul id="recommendations" class="text-left space-y-2 text-sm text-gray-600">
+                                    <!-- Recommendations will be dynamically inserted here -->
+                                </ul>
+                            </div>
+                            
+                            <button id="restart-quiz" class="btn-secondary mt-6">Take Quiz Again</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Singapore Retail Insights</h3>
+                    <p class="text-gray-400 text-sm">Comprehensive analysis of Singapore's retail market and consumer behavior trends for businesses and marketers.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#consumer-groups" class="hover:text-white transition-colors">Consumer Groups</a></li>
+                        <li><a href="#market-trends" class="hover:text-white transition-colors">Market Trends</a></li>
+                        <li><a href="#interactive-map" class="hover:text-white transition-colors">Explore SG</a></li>
+                        <li><a href="#lifestyle-quiz" class="hover:text-white transition-colors">Lifestyle Quiz</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">About</h3>
+                    <p class="text-gray-400 text-sm">This interactive website provides insights into Singapore's retail market based on comprehensive market research and analysis.</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>Built with <a href="https://flowith.net" target="_blank" class="text-gray-300 hover:text-white">Flowith Oracle</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="consumer-groups.js"></script>
+    <script src="market-trends.js"></script>
+    <script src="interactive-map.js"></script>
+    <script src="lifestyle-quiz.js"></script>
+    <script src="main.js"></script>
+    
+    <script>
+        window.addEventListener("wheel", (e)=> {
+            const isPinching = e.ctrlKey
+            if(isPinching) e.preventDefault()
+        }, { passive: false })
+        
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
